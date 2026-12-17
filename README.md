@@ -33,7 +33,7 @@ Python / Kotlin / C · DoH / ECH / 本地隧道 · GitHub Actions 自动化
 ![DoH](https://img.shields.io/badge/DoH-DNS_over_HTTPS-0969DA?style=flat-square)
 ![ECH](https://img.shields.io/badge/ECH-Encrypted_Client_Hello-8250DF?style=flat-square)
 ![HTTP Gateway](https://img.shields.io/badge/HTTP_Gateway-自托管-1F2328?style=flat-square)
-![Self-hosted](https://img.shields.io/badge/Self-hosted-自托管-0969DA?style=flat-square)
+![Self-hosted](https://img.shields.io/badge/Self--hosted-%E8%87%AA%E6%89%98%E7%AE%A1-0969DA?style=flat-square)
 
 **工程与自动化**
 
